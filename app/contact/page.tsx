@@ -183,8 +183,8 @@ export default function ContactPage() {
             <h2 className="text-2xl font-bold mb-4">Prefer Email?</h2>
             <p className="text-muted-foreground mb-6 leading-relaxed">
               You can also reach me directly at{" "}
-              <a href="mailto:contact@example.com" className="text-accent hover:underline font-medium">
-                contact@example.com
+              <a href="mailto:aaxiomcrest@gmail.com" className="text-accent hover:underline font-medium">
+                aaxiomcrest@gmail.com
               </a>
             </p>
             <p className="text-sm text-muted-foreground">

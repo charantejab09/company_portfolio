@@ -13,7 +13,7 @@ export function Footer() {
             <p className="text-sm text-muted-foreground leading-relaxed">
               Building exceptional digital experiences with 8+ years of proven engineering excellence.
             </p>
-            <div className="flex items-center gap-3">
+            {/* <div className="flex items-center gap-3">
               <a
                 href="https://github.com"
                 target="_blank"
@@ -44,7 +44,7 @@ export function Footer() {
               >
                 <Mail className="h-5 w-5" />
               </a>
-            </div>
+            </div> */}
           </div>
 
           <div className="space-y-4">
