@@ -8,7 +8,7 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Kavya | Senior Software Engineer | 8+ Years Experience",
+  title: "Kavya(Manju) | Senior Software Engineer | 8+ Years Experience",
   description:
     "Building stunning, scalable digital products with 8+ years of engineering expertise. Specialized in full-stack development, cloud architecture, and elegant user experiences.",
   generator: "v0.app",

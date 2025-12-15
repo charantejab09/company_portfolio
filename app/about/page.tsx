@@ -24,7 +24,7 @@ export default function AboutPage() {
         <section className="container mx-auto px-6 lg:px-8 py-32 lg:py-40">
           <motion.div {...fadeInUp} className="max-w-4xl">
             <div className="inline-block mb-8 px-6 py-2 rounded-full glass-effect text-sm font-medium border border-primary/20">
-              About Kavya
+              About Kavya.Manju
             </div>
             <h1 className="text-6xl lg:text-7xl font-bold tracking-tight mb-8 text-balance leading-tight">
               <span className="gradient-text">8+ Years</span> of Building Software That Matters
@@ -43,7 +43,7 @@ export default function AboutPage() {
           >
             <div className="space-y-8 text-xl text-muted-foreground leading-relaxed">
               <p>
-                I'm Kavya, a Senior Software Engineer with 8+ years of experience building enterprise-scale web, mobile,
+                I'm Kavya(Manju), a Senior Software Engineer with 8+ years of experience building enterprise-scale web, mobile,
                 cloud, and AI-powered platforms. My journey started as a UI/UX Designer and evolved into full-stack
                 development, where I discovered my passion for creating scalable architectures and solving complex
                 technical challenges.

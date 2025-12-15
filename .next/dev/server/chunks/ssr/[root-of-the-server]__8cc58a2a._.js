@@ -72,7 +72,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$vercel$2f$
 ;
 ;
 const metadata = {
-    title: "Kavya | Senior Software Engineer | 8+ Years Experience",
+    title: "Kavya(Manju) | Senior Software Engineer | 8+ Years Experience",
     description: "Building stunning, scalable digital products with 8+ years of engineering expertise. Specialized in full-stack development, cloud architecture, and elegant user experiences.",
     generator: "v0.app",
     icons: {

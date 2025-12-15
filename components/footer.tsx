@@ -9,7 +9,7 @@ export function Footer() {
       <div className="container mx-auto px-6 lg:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
           <div className="space-y-4">
-            <h3 className="text-2xl font-bold gradient-text">Kavya</h3>
+            <h3 className="text-2xl font-bold gradient-text">Kavya(Manju)</h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
               Building exceptional digital experiences with 8+ years of proven engineering excellence.
             </p>
@@ -92,7 +92,7 @@ export function Footer() {
 
         <div className="pt-8 border-t border-primary/20 text-center">
           <p className="text-sm text-muted-foreground flex items-center justify-center gap-2">
-            © {new Date().getFullYear()} Kavya. Crafted with <Heart className="w-4 h-4 text-primary fill-primary" /> and
+            © {new Date().getFullYear()} Kavya(Manju). Crafted with <Heart className="w-4 h-4 text-primary fill-primary" /> and
             code.
           </p>
         </div>

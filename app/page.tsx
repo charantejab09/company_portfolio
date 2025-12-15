@@ -52,7 +52,7 @@ export default function HomePage() {
               transition={{ duration: 0.8, delay: 0.1 }}
               className="text-6xl lg:text-7xl xl:text-8xl font-bold tracking-tight mb-8 text-balance leading-[1.1]"
             >
-              Hi, I'm <span className="gradient-text">Kavya</span>
+              Hi, I'm <span className="gradient-text">Kavya.Manju</span>
               <br />
               <span className="text-muted-foreground text-4xl lg:text-5xl xl:text-6xl font-normal mt-4 block">
                 Crafting Beautiful Digital Experiences

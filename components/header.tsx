@@ -55,7 +55,7 @@ export function Header() {
             href="/"
             className="text-2xl font-bold tracking-tight gradient-text hover:scale-105 transition-transform"
           >
-            Kavya
+            Kavya(Manju)
           </Link>
 
           <nav className="hidden md:flex items-center gap-8">
